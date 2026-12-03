@@ -34,7 +34,7 @@
       <p class="eyebrow mono rise d1"><span class="dot"></span>Biomedical Engineering · CBU '28</p>
       <h1 data-split aria-label="Simon Koontz"><span class="line">Simon</span><span class="line">Koontz</span></h1>
       <p class="tagline rise d2">Designing hardware for <em class="s">the human body.</em></p>
-      <p class="lede rise d3">Biomedical engineering student at California Baptist University in Riverside, concentrating in mechanical systems. I design, build and test medical device hardware, from optical test fixtures to cardiac devices.</p>
+      <p class="lede rise d3">Biomedical engineering student at California Baptist University in Riverside, concentrating in mechanical systems. I design, build and test medical device hardware, from optical test fixtures to a muscle-controlled robotic hand.</p>
       <div class="actions rise d4">
         <a class="btn btn-solid" href="#projects">View my work <span class="ar">→</span></a>
         <!-- When you add your resume PDF at assets/Simon-Koontz-Resume.pdf, change href below to that path -->
@@ -70,7 +70,7 @@
       <dl class="facts" data-reveal style="--d:1">
         <div><dt>Degree</dt><dd>B.S. Biomedical Engineering, Mechanical Systems concentration</dd></div>
         <div><dt>School</dt><dd>California Baptist University, expected Apr 2028</dd></div>
-        <div><dt>Focus</dt><dd>Medical devices, opto-mechanics, test &amp; validation</dd></div>
+        <div><dt>Focus</dt><dd>Medical devices, opto-mechanics, robotics, test &amp; validation</dd></div>
         <div><dt>Activities</dt><dd>CBU Cardiac Engineering Team, BMES, competitive intramural volleyball</dd></div>
       </dl>
     </div>
@@ -87,7 +87,8 @@
         <div>
           <h3>Biomechanics Student Lab Work</h3>
           <div class="org">California Baptist University</div>
-          <p><em class="todo">Add 1–2 sentences: what the lab studies and what you do there.</em></p>
+          <p>Building a robotic hand controlled by muscle signals. An 8-channel EMG armband reads forearm activity, a Random Forest model classifies the gesture in real time, and an Arduino moves each of the five fingers. Now developing a magnetic sensing glove with 3D Hall-effect sensors for continuous finger tracking.</p>
+          <ul class="tags"><li>Python</li><li>C++</li><li>Arduino</li><li>Machine learning</li><li>EMG signal processing</li><li>Embedded systems</li></ul>
         </div>
       </li>
       <li data-reveal>
@@ -120,7 +121,19 @@
   <div class="wrap">
     <div class="sec-head" data-reveal><span class="num mono">03</span><h2>Selected <em class="s">work</em></h2></div>
     <div class="projects">
-      <a class="pcard" href="projects/alcon-test-fixture.html" data-reveal>
+      <a class="pcard" href="projects/emg-robotic-hand.html" data-reveal>
+        <div class="ph">
+          <span>Photo → assets/img/hand-cover.jpg</span>
+          <img src="assets/img/hand-cover.jpg" alt="EMG-controlled robotic hand" onerror="this.remove()">
+        </div>
+        <div class="body">
+          <div class="meta mono"><span>CBU Biomechanics · Research</span><span>2026</span></div>
+          <h3>EMG-Controlled Robotic Hand</h3>
+          <p>A five-finger robotic hand driven by forearm muscle signals, using machine learning to classify gestures in real time.</p>
+          <span class="arrow">View project <span>→</span></span>
+        </div>
+      </a>
+      <a class="pcard" href="projects/alcon-test-fixture.html" data-reveal style="--d:1">
         <div class="ph">
           <span>Photo → assets/img/alcon-cover.jpg</span>
           <img src="assets/img/alcon-cover.jpg" alt="Alcon UNITY M surgical microscope" onerror="this.remove()">
@@ -132,7 +145,7 @@
           <span class="arrow">View project <span>→</span></span>
         </div>
       </a>
-      <a class="pcard" href="projects/cardiac-device.html" data-reveal style="--d:1">
+      <a class="pcard" href="projects/cardiac-device.html" data-reveal>
         <div class="ph">
           <span>Photo → assets/img/cardiac-cover.jpg</span>
           <img src="assets/img/cardiac-cover.jpg" alt="Cardiac device design" onerror="this.remove()">
@@ -144,14 +157,6 @@
           <span class="arrow">View project <span>→</span></span>
         </div>
       </a>
-      <div class="pcard empty" data-reveal>
-        <div class="ph"><span>Next project</span></div>
-        <div class="body">
-          <div class="meta mono"><span>Class / Personal</span><span>Year</span></div>
-          <h3 class="muted">Your next project</h3>
-          <p>A class project, capstone or personal build.</p>
-        </div>
-      </div>
       <div class="pcard empty" data-reveal style="--d:1">
         <div class="ph"><span>Next project</span></div>
         <div class="body">
@@ -178,7 +183,11 @@
       </div>
       <div data-reveal style="--d:2">
         <h3>Build</h3>
-        <ul><li>Rapid prototyping</li><li>Manufacturing</li><li><em class="todo">Add software: e.g. SolidWorks, MATLAB…</em></li></ul>
+        <ul><li>Rapid prototyping</li><li>Manufacturing</li><li><em class="todo">Add CAD software: e.g. SolidWorks</em></li></ul>
+      </div>
+      <div data-reveal style="--d:3">
+        <h3>Code &amp; Electronics</h3>
+        <ul><li>Python</li><li>C++ / Arduino</li><li>Machine learning</li><li>EMG signal processing</li><li>Embedded systems &amp; sensors</li></ul>
       </div>
     </div>
   </div>

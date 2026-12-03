@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EMG Robotic Hand — Simon Koontz</title>
+  <meta name="description" content="A five-finger robotic hand controlled by muscle signals: 8-channel EMG, Random Forest gesture classification in Python, and Arduino finger control.">
+  <meta name="theme-color" content="#0a0b0d">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/main.js" defer></script>
+</head>
+<body>
+
+<nav class="nav solid">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="dot"></span>SIMON KOONTZ</a>
+    <ul>
+      <li class="hide-sm"><a class="link" href="../index.html#about">About</a></li>
+      <li><a class="link" href="../index.html#experience">Experience</a></li>
+      <li><a class="link" href="../index.html#projects">Projects</a></li>
+      <li><a class="link" href="../index.html#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap page-top">
+  <p class="crumb mono"><a href="../index.html#projects">← All projects</a></p>
+
+  <header class="phead">
+    <p class="eyebrow mono rise d1"><span class="dot"></span>Project 01 · CBU Biomechanics Lab</p>
+    <h1 class="rise d1">EMG-Controlled Robotic Hand</h1>
+    <p class="lede rise d2">A five-finger robotic hand that moves when you move. An armband reads the electrical signals from your forearm muscles, a machine learning model figures out which gesture you're making, and the hand copies it in real time.</p>
+  </header>
+
+  <div class="specs rise d3">
+    <div><b>Role</b><span>Student Researcher</span></div>
+    <div><b>Lab</b><span>CBU Biomechanics</span></div>
+    <div><b>Timeline</b><span>Sep 2026 – Present</span></div>
+    <div><b>Tools</b><span>Python, C++, Arduino</span></div>
+  </div>
+
+  <div class="ph hero-img" data-reveal>
+    <span>Main photo → assets/img/hand-cover.jpg</span>
+    <img src="../assets/img/hand-cover.jpg" alt="EMG-controlled robotic hand" onerror="this.remove()">
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>How it works</h2>
+    <div class="txt">
+      <ol class="pipeline">
+        <li><b>01 · Sense</b><span>8-channel MindRove EMG armband reads forearm muscle activity</span></li>
+        <li><b>02 · Process</b><span>Signal processing and feature extraction in Python</span></li>
+        <li><b>03 · Classify</b><span>Random Forest model predicts the hand gesture in real time</span></li>
+        <li><b>04 · Actuate</b><span>Arduino drives each of the five fingers</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>What I did</h2>
+    <div class="txt">
+      <ul>
+        <li>Built a real-time EMG control system that classifies hand gestures and actuates a five-finger robotic hand.</li>
+        <li>Implemented Random Forest classification in Python, including EMG signal processing and feature extraction.</li>
+        <li>Connected Python and Arduino so muscle activity turns into individual finger movements.</li>
+        <li>Added real-time prediction smoothing for steadier gesture recognition and cleaner transitions between movements.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>Testing</h2>
+    <div class="txt">
+      <p>Collected experimental data and evaluated the classifier with confusion matrices, plus PCA and t-SNE to see how well different gestures separate. <em class="todo">Add your best accuracy number if you have one, e.g. "92% accuracy across 5 gestures".</em></p>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>What's next</h2>
+    <div class="txt">
+      <p>I'm now building an alternative control method: a magnetic sensing glove that uses 3D Hall-effect sensors to track each finger continuously, for smoother and more intuitive control than discrete gestures.</p>
+    </div>
+  </div>
+
+  <div class="gallery" data-reveal>
+    <div class="ph"><span>hand-1.jpg</span><img src="../assets/img/hand-1.jpg" alt="" onerror="this.remove()"></div>
+    <div class="ph"><span>hand-2.jpg</span><img src="../assets/img/hand-2.jpg" alt="" onerror="this.remove()"></div>
+    <div class="ph"><span>hand-3.jpg</span><img src="../assets/img/hand-3.jpg" alt="" onerror="this.remove()"></div>
+  </div>
+
+  <div class="next">
+    <span class="mono muted">Next project</span>
+    <a href="alcon-test-fixture.html">Optical Test Fixture →</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap mono">
+    <span>© 2026 Simon Koontz</span>
+    <span>Riverside, CA</span>
+  </div>
+</footer>
+
+</body>
+</html>
