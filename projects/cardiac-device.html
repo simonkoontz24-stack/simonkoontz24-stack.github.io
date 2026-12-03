@@ -33,14 +33,14 @@
   <header class="phead">
     <p class="eyebrow mono rise d1"><span class="dot"></span>Project 03 · CBU Cardiac Engineering</p>
     <h1 class="rise d1">Total Artificial Heart</h1>
-    <p class="lede rise d2">As Design Team Lead on CBU's Cardiac Engineering Team, I lead a 6-person team designing a total artificial heart: a device that replaces the pumping function of both sides of a failing heart. Our team placed <strong>3rd overall</strong> at the 32nd ISMCS Annual Meeting in Suzhou, China.</p>
+    <p class="lede rise d2">As Design Team Lead on CBU's Cardiac Engineering Team, I lead a 6-person team designing a total artificial heart: a device that replaces the pumping function of both sides of a failing heart. Our current prototype, Pulse 5, reached 6.7 L/min on a mock circulatory loop, and our team placed <strong>3rd overall</strong> at the 32nd ISMCS Annual Meeting in Suzhou, China.</p>
   </header>
 
   <div class="specs rise d3">
     <div><b>Role</b><span>Design Team Lead (6 people)</span></div>
     <div><b>Team</b><span>CBU Cardiac Engineering</span></div>
     <div><b>Result</b><span>3rd overall, ISMCS 2026</span></div>
-    <div><b>Tools</b><span>SolidWorks, ANSYS Fluent</span></div>
+    <div><b>Tools</b><span>SolidWorks, ANSYS Fluent &amp; Mechanical</span></div>
   </div>
 
   <div class="ph hero-img" data-reveal>
@@ -56,23 +56,80 @@
   </div>
 
   <div class="prose" data-reveal>
+    <h2>Requirements</h2>
+    <div class="txt">
+      <p>We set our design inputs from ISO 14708-5 (circulatory implants), FDA guidance and native heart function. A few that shaped the mechanical design most:</p>
+      <div class="reqs">
+        <div><b>4–10 L/min</b><span>adjustable cardiac output</span></div>
+        <div><b>12 × 8 × 6 cm</b><span>must fit the chest cavity (576 mL)</span></div>
+        <div><b>≤ 800 g</b><span>light enough to hang from the aorta</span></div>
+        <div><b>FoS ≥ 2</b><span>minimum factor of safety on mechanical parts</span></div>
+        <div><b>10 years</b><span>service life after implantation</span></div>
+        <div><b>No mixing</b><span>oxygenated and deoxygenated blood kept separate</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>How the design evolved</h2>
+    <div class="txt">
+      <p>The team's earliest hearts were peristaltic pumps: rollers squeezing fluid-filled tubing. The tubing wore out quickly and damaged too many red blood cells, so the team moved to a positive displacement pump with one-way valves. Our current generation, Pulse 5, adds flexible silicone ventricles that keep the left and right sides of the heart fully separate and let each side run on its own.</p>
+      <figure class="inline-fig">
+        <img src="../assets/img/cardiac-history.jpg" alt="Timeline of the team's Pulse total artificial heart prototypes from Pulse 1 in 2023 to Pulse 4 in 2025" loading="lazy">
+        <figcaption class="mono">Pulse 1 → Pulse 4, 2023–2025</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
     <h2>What I did</h2>
     <div class="txt">
       <ul>
-        <li>Joined as a design team member in Aug 2025; promoted to Design Team Lead in Mar 2026.</li>
-        <li>Lead CAD development of the device concept in SolidWorks.</li>
-        <li>Use CFD in ANSYS Fluent to evaluate how blood flows through the design.</li>
-        <li>Attended MD&amp;M West with the team to research current medical device technology.</li>
-        <li>Lead a 6-person design team, coordinating CAD work and design reviews.</li>
+        <li>Primary CAD contributor for the next-generation heart: designed and refined major pump components and assemblies in SolidWorks.</li>
+        <li>Led the team's simulation work: CFD in ANSYS Fluent to study blood flow, and static structural analysis in ANSYS Mechanical.</li>
+        <li>Researched and experimentally evaluated valve designs for the pump, including a custom bileaflet mechanical valve.</li>
+        <li>Joined as a design team member and was promoted to Design Team Lead in Mar 2026; I now lead a 6-person design team, coordinating CAD work and design reviews.</li>
       </ul>
     </div>
   </div>
 
   <div class="prose" data-reveal>
-    <h2>Result</h2>
+    <h2>Simulation</h2>
     <div class="txt">
-      <div class="stat"><span class="num">3rd</span><span class="lbl">overall at the 32nd ISMCS Annual Meeting · Suzhou, China · Oct 2026</span></div>
-      <p>We built a clear 3D-printed prototype of the device and presented it at the annual meeting of the International Society for Mechanical Circulatory Support (ISMCS), placing 3rd overall.</p>
+      <p>The silicone ventricles flex on every beat, so their durability is the biggest risk in the design. I led a static structural study in ANSYS Mechanical of an early membrane design compressed 20 mm. Peak strain was about <strong>14.4%</strong>, concentrated on the outer folds, which tells us where to change the geometry to make the membrane last through millions of cycles.</p>
+      <figure class="inline-fig">
+        <img src="../assets/img/cardiac-fea.jpg" alt="ANSYS Mechanical result showing maximum principal elastic strain on a pleated silicone membrane, highest on the outer folds" loading="lazy">
+        <figcaption class="mono">ANSYS Mechanical · max principal elastic strain, 20 mm compression</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>Valves</h2>
+    <div class="txt">
+      <p>Earlier versions used silicone duckbill valves. For Pulse 5 we designed a bileaflet mechanical valve modeled on proven commercial heart valves, so we could 3D print it in biocompatible resin and test it in-house.</p>
+      <figure class="inline-fig">
+        <img src="../assets/img/cardiac-valve.jpg" alt="CAD of the team's bileaflet mechanical heart valve with leaflets closed and open" loading="lazy">
+        <figcaption class="mono">Bileaflet valve · leaflets closed (left) and open (right)</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>Results</h2>
+    <div class="txt">
+      <div class="stats">
+        <div class="stat"><span class="num">6.7</span><span class="lbl">L/min peak flow on a mock circulatory loop, up from 4.2 with Pulse 4</span></div>
+        <div class="stat"><span class="num">3rd</span><span class="lbl">overall at the 32nd ISMCS Annual Meeting · Suzhou, China · Oct 2026</span></div>
+      </div>
+      <p>Moving to flexible silicone ventricles also cut red blood cell damage by 35.6% compared with Pulse 4. We presented the work at the annual meeting of the International Society for Mechanical Circulatory Support (ISMCS) and placed 3rd overall.</p>
+    </div>
+  </div>
+
+  <div class="prose" data-reveal>
+    <h2>What's next</h2>
+    <div class="txt">
+      <p>Next we're balancing pressure between the left and right ventricles, reaching full physiological flow, and redesigning the membrane geometry to lower peak strain. That work will need more CFD, including modeling two separate fluids inside the housing.</p>
     </div>
   </div>
 
