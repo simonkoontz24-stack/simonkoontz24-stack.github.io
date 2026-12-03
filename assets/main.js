@@ -10,6 +10,17 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
+  // Copy email button
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    const label = btn.textContent;
+    btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(btn.dataset.copy); btn.textContent = 'Copied ✓'; }
+      catch { btn.textContent = btn.dataset.copy; }
+      btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = label; btn.classList.remove('copied'); }, 1800);
+    });
+  });
+
   // Split hero name into letters for the slide-up reveal
   document.querySelectorAll('[data-split]').forEach((el) => {
     let i = 0;
