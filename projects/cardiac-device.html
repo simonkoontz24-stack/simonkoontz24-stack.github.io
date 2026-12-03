@@ -5,16 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Heart Hackathon Device — Simon Koontz</title>
   <meta name="description" content="Leading the design team of the CBU Cardiac Engineering Team on a cardiac device concept for the 2026 Heart Hackathon, using CAD and CFD.">
+  <meta name="theme-color" content="#0a0b0d">
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/main.js" defer></script>
 </head>
 <body>
 
-<nav class="nav">
+<nav class="nav solid">
   <div class="wrap">
-    <a class="brand" href="../index.html">SIMON<span>/</span>KOONTZ</a>
+    <a class="brand" href="../index.html"><span class="dot"></span>SIMON KOONTZ</a>
     <ul>
       <li class="hide-sm"><a class="link" href="../index.html#about">About</a></li>
       <li><a class="link" href="../index.html#experience">Experience</a></li>
@@ -24,11 +27,11 @@
   </div>
 </nav>
 
-<main class="wrap">
+<main class="wrap page-top">
   <p class="crumb mono"><a href="../index.html#projects">← All projects</a></p>
 
   <header class="phead">
-    <p class="eyebrow mono rise">Project 02 · CBU Cardiac Engineering</p>
+    <p class="eyebrow mono rise d1"><span class="dot"></span>Project 02 · CBU Cardiac Engineering</p>
     <h1 class="rise d1">Heart Hackathon Cardiac Device</h1>
     <p class="lede rise d2">As Design Team Lead on CBU's student cardiac engineering team, I lead the design of our device concept for the 2026 Heart Hackathon, using CAD and computational fluid dynamics.</p>
   </header>
@@ -40,19 +43,19 @@
     <div><b>Tools</b><span>CAD, CFD <em class="todo">+ software</em></span></div>
   </div>
 
-  <div class="ph hero-img">
+  <div class="ph hero-img" data-reveal>
     <span>Main photo → assets/img/cardiac-cover.jpg</span>
     <img src="../assets/img/cardiac-cover.jpg" alt="Cardiac device design" onerror="this.remove()">
   </div>
 
-  <div class="prose">
+  <div class="prose" data-reveal>
     <h2>The problem</h2>
     <div class="txt">
       <p><em class="todo">What clinical problem is the device solving? Who is the patient, and what goes wrong today? 2–3 sentences.</em></p>
     </div>
   </div>
 
-  <div class="prose">
+  <div class="prose" data-reveal>
     <h2>What I did</h2>
     <div class="txt">
       <ul>
@@ -65,14 +68,14 @@
     </div>
   </div>
 
-  <div class="prose">
+  <div class="prose" data-reveal>
     <h2>Result</h2>
     <div class="txt">
       <p><em class="todo">Where it stands: prototype built? competition placement? a CFD finding (e.g. "reduced peak shear stress by X%")?</em></p>
     </div>
   </div>
 
-  <div class="gallery">
+  <div class="gallery" data-reveal>
     <div class="ph"><span>cardiac-1.jpg</span><img src="../assets/img/cardiac-1.jpg" alt="" onerror="this.remove()"></div>
     <div class="ph"><span>cardiac-2.jpg</span><img src="../assets/img/cardiac-2.jpg" alt="" onerror="this.remove()"></div>
     <div class="ph"><span>cardiac-3.jpg</span><img src="../assets/img/cardiac-3.jpg" alt="" onerror="this.remove()"></div>
