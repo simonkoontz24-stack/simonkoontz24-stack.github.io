@@ -1,0 +1,4 @@
+node_modules/
+.taste-skill/
+.playwright-mcp/
+.DS_Store
