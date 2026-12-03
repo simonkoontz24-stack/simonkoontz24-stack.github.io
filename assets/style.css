@@ -136,17 +136,6 @@ em.s { font-family: var(--serif); font-style: italic; font-weight: 400; letter-s
   mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 72%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%);
   mask-composite: intersect;
 }
-.chip {
-  position: absolute; z-index: 2; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.04em;
-  padding: 8px 12px; border-radius: 999px; background: rgba(19, 22, 27, 0.8); border: 1px solid var(--line);
-  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); white-space: nowrap;
-  display: flex; align-items: center; gap: 8px; animation: bob 5s ease-in-out infinite;
-}
-.chip i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
-.chip.c1 { top: 14%; left: -10%; }
-.chip.c2 { top: 46%; right: -8%; animation-delay: -1.6s; }
-.chip.c3 { bottom: 16%; left: -4%; animation-delay: -3.2s; }
-@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 
 /* ECG line */
 .ecg { position: absolute; left: 0; right: 0; bottom: 40px; height: 130px; pointer-events: none; }
@@ -161,8 +150,6 @@ em.s { font-family: var(--serif); font-style: italic; font-weight: 400; letter-s
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: 1fr; padding-bottom: 170px; }
   .portrait-wrap { width: min(78%, 340px); justify-self: start; margin-top: 8px; }
-  .chip.c1 { left: auto; right: -14%; }
-  .chip.c3 { left: auto; right: -10%; }
 }
 
 /* ===== Marquee ===== */
