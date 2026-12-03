@@ -381,3 +381,5 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 .reqs span { display: block; margin-top: 6px; font-size: 0.86rem; color: var(--ink-2); line-height: 1.4; }
 @media (max-width: 680px) { .reqs { grid-template-columns: 1fr 1fr; } }
 .stats { display: flex; flex-wrap: wrap; gap: 18px 44px; margin-bottom: 6px; }
+.stats .stat { align-items: center; flex-wrap: nowrap; }
+.stats .stat .num { min-width: 2.9ch; }
