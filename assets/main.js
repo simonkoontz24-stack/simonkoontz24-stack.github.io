@@ -10,7 +10,12 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
-  // Copy email button
+  // Respect reduced motion: don't autoplay videos, show controls instead
+  if (reduce) {
+    document.querySelectorAll('video[autoplay]').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+
+    // Copy email button
   document.querySelectorAll('[data-copy]').forEach((btn) => {
     const label = btn.textContent;
     btn.addEventListener('click', async () => {
