@@ -289,6 +289,30 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 36px 0 clamp(64px, 9vw, 112px); }
 .gallery .ph { aspect-ratio: 4 / 3; }
 @media (max-width: 680px) { .gallery { grid-template-columns: 1fr 1fr; } }
+/* Contained video with blurred fill (home card) */
+.ph.contain .blurbg { position: absolute; inset: -30px; background-size: cover; background-position: center; filter: blur(26px) brightness(0.45) saturate(1.2); }
+.ph.contain video { object-fit: contain; object-position: center; z-index: 1; }
+@media (hover: hover) { .pcard:hover .ph.contain video { transform: scale(1.03); } }
+
+/* Accuracy chart */
+.stat { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 22px; }
+.stat .num { font-size: clamp(2.6rem, 6vw, 3.8rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1; color: var(--ink); }
+.stat .lbl { color: var(--ink-2); max-width: 16em; line-height: 1.4; }
+.bars { margin: 0 0 24px; padding: 20px 22px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+.bars figcaption { color: var(--ink-3); font-size: 0.66rem; margin-bottom: 16px; }
+.bar-row, .bar-axis { display: grid; grid-template-columns: 56px 1fr 52px; align-items: center; gap: 12px; }
+.bar-row { padding: 7px 0; }
+.bar-row .g { color: var(--ink); font-size: 0.92rem; }
+.bar-row .v { color: var(--ink); font-family: var(--mono); font-size: 0.8rem; text-align: right; }
+.track { position: relative; height: 12px; background: repeating-linear-gradient(90deg, transparent 0 calc(50% - 1px), var(--line) calc(50% - 1px) 50%) ; border-left: 1px solid var(--ink-3); }
+.track i { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--v) * 1%); background: var(--accent); border-radius: 0 4px 4px 0; transform-origin: left; transition: transform 1.2s var(--ease); }
+.bar-row:nth-child(3) .track i { transition-delay: 0.1s; } .bar-row:nth-child(4) .track i { transition-delay: 0.2s; } .bar-row:nth-child(5) .track i { transition-delay: 0.3s; }
+.js .bars .track i { transform: scaleX(0); }
+.js .in .bars .track i { transform: scaleX(1); }
+@media (hover: hover) { .bar-row:hover .track i { background: var(--accent-2); } }
+.bar-axis .ticks { display: flex; justify-content: space-between; color: var(--ink-3); font-size: 0.62rem; padding-top: 6px; }
+.bar-axis .ticks b { font-weight: 400; }
+
 /* Video demo block */
 .demo { display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: clamp(28px, 6vw, 80px); align-items: center; margin-bottom: clamp(56px, 8vw, 96px); }
 .demo-video { position: relative; aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden; background: #000; border: 1px solid var(--line); box-shadow: 0 30px 80px -30px var(--glow); }
