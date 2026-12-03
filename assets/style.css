@@ -293,6 +293,9 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; padding: 36px 0 clamp(64px, 9vw, 112px); }
 .gallery .ph { aspect-ratio: 4 / 3; }
 @media (max-width: 680px) { .gallery { grid-template-columns: 1fr 1fr; } }
+.wide-fig { margin: 36px 0 clamp(64px, 9vw, 112px); padding-top: 36px; border-top: 1px solid var(--line); }
+.wide-fig img { width: 100%; border-radius: var(--radius); }
+.wide-fig figcaption { color: var(--ink-3); margin-top: 14px; }
 .next { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 32px 0; border-top: 1px solid var(--line); margin-bottom: 48px; }
 .next a { text-decoration: none; font-size: clamp(1.3rem, 3vw, 2rem); font-weight: 600; letter-spacing: -0.03em; transition: color 0.2s; }
 .next a:hover { color: var(--accent); }
