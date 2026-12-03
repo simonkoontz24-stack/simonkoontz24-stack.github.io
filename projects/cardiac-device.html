@@ -73,7 +73,7 @@
   <div class="prose" data-reveal>
     <h2>How the design evolved</h2>
     <div class="txt">
-      <p>The team's earliest hearts were peristaltic pumps: rollers squeezing fluid-filled tubing. The tubing wore out quickly and damaged too many red blood cells, so the team moved to a positive displacement pump with one-way valves. Our current generation, Pulse 5, adds flexible silicone ventricles that keep the left and right sides of the heart fully separate and let each side run on its own.</p>
+      <p>The team's earliest hearts were peristaltic pumps: rollers squeezing fluid-filled tubing. The tubing wore out quickly and damaged too many red blood cells, so the team moved to a positive displacement pump with one-way valves. Our current generation, Pulse 5, builds on that design to keep the left and right sides of the heart separate.</p>
       <figure class="inline-fig">
         <img src="../assets/img/cardiac-history.jpg" alt="Timeline of the team's Pulse total artificial heart prototypes from Pulse 1 in 2023 to Pulse 4 in 2025" loading="lazy">
         <figcaption class="mono">Pulse 1 → Pulse 4, 2023–2025</figcaption>
@@ -88,19 +88,8 @@
         <li>Primary CAD contributor for the next-generation heart: designed and refined major pump components and assemblies in SolidWorks.</li>
         <li>Led the team's simulation work: CFD in ANSYS Fluent to study blood flow, and static structural analysis in ANSYS Mechanical.</li>
         <li>Researched and experimentally evaluated valve designs for the pump, including a custom bileaflet mechanical valve.</li>
-        <li>Joined as a design team member and was promoted to Design Team Lead in Mar 2026; I now lead a 6-person design team, coordinating CAD work and design reviews.</li>
+        <li>Joined as a design team member in Sep 2024 and was promoted to Design Team Lead in Mar 2026; I now lead a 6-person design team, coordinating CAD work and design reviews.</li>
       </ul>
-    </div>
-  </div>
-
-  <div class="prose" data-reveal>
-    <h2>Simulation</h2>
-    <div class="txt">
-      <p>The silicone ventricles flex on every beat, so their durability is the biggest risk in the design. I led a static structural study in ANSYS Mechanical of an early membrane design compressed 20 mm. Peak strain was about <strong>14.4%</strong>, concentrated on the outer folds, which tells us where to change the geometry to make the membrane last through millions of cycles.</p>
-      <figure class="inline-fig">
-        <img src="../assets/img/cardiac-fea.jpg" alt="ANSYS Mechanical result showing maximum principal elastic strain on a pleated silicone membrane, highest on the outer folds" loading="lazy">
-        <figcaption class="mono">ANSYS Mechanical · max principal elastic strain, 20 mm compression</figcaption>
-      </figure>
     </div>
   </div>
 
@@ -122,27 +111,23 @@
         <div class="stat"><span class="num">6.7</span><span class="lbl">L/min peak flow on a mock circulatory loop, up from 4.2 with Pulse 4</span></div>
         <div class="stat"><span class="num">3rd</span><span class="lbl">overall at the 32nd ISMCS Annual Meeting · Suzhou, China · Oct 2026</span></div>
       </div>
-      <p>Moving to flexible silicone ventricles also cut red blood cell damage by 35.6% compared with Pulse 4. We presented the work at the annual meeting of the International Society for Mechanical Circulatory Support (ISMCS) and placed 3rd overall.</p>
+      <p>Pulse 5 also cut red blood cell damage by 35.6% compared with Pulse 4. We presented the work at the annual meeting of the International Society for Mechanical Circulatory Support (ISMCS) and placed 3rd overall.</p>
     </div>
   </div>
 
   <div class="prose" data-reveal>
     <h2>What's next</h2>
     <div class="txt">
-      <p>Next we're balancing pressure between the left and right ventricles, reaching full physiological flow, and redesigning the membrane geometry to lower peak strain. That work will need more CFD, including modeling two separate fluids inside the housing.</p>
+      <p>Next we're balancing pressure between the left and right ventricles and pushing toward full physiological flow, with more CFD work in ANSYS Fluent to guide the design.</p>
     </div>
   </div>
 
   <div class="figs">
     <figure data-reveal>
-      <img src="../assets/img/cardiac-cad.jpg" alt="SolidWorks section view of the total artificial heart showing its internal chamber and inlet and outlet ports" loading="lazy">
-      <figcaption class="mono">SolidWorks section view of the device</figcaption>
-    </figure>
-    <figure data-reveal style="--d:1">
       <img src="../assets/img/cardiac-ismcs.jpg" alt="CBU Cardiac Engineering team on stage at the 32nd ISMCS Annual Meeting in Suzhou, China" loading="lazy">
       <figcaption class="mono">32nd ISMCS Annual Meeting · Suzhou, China · Oct 2026</figcaption>
     </figure>
-    <figure class="span" data-reveal>
+    <figure data-reveal style="--d:1">
       <img src="../assets/img/cardiac-team.jpg" alt="The full CBU Cardiac Engineering Team at the Troesh Engineering Building" loading="lazy">
       <figcaption class="mono">The CBU Cardiac Engineering Team</figcaption>
     </figure>
